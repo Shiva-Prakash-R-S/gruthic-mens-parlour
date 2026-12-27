@@ -1,0 +1,386 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Gruthic Men's Parlour - Haircuts, beard grooming and premium men's grooming services.">
+
+    <title>Gruthic Men's Parlour</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <a href="#home" class="logo">
+            <i class="fa-solid fa-scissors"></i>
+
+            <div>
+                <h2>GRUTHIC</h2>
+                <span>MEN'S PARLOUR</span>
+            </div>
+        </a>
+
+        <!-- Language Switcher -->
+        <div class="language-switch">
+            <button class="lang-btn active" data-lang="en">EN</button>
+            <button class="lang-btn" data-lang="kn">ಕನ್ನಡ</button>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button class="menu-btn" id="menuBtn"
+            aria-label="Toggle navigation"
+            aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <!-- Navigation -->
+        <nav class="nav" id="navMenu">
+
+            <a href="#home" data-i18n="home">Home</a>
+
+            <a href="#services" data-i18n="services">Services</a>
+
+            <a href="#gallery" data-i18n="gallery">Gallery</a>
+
+            <a href="#contact" data-i18n="contact">Contact</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="subtitle" data-i18n="subtitle">
+                PREMIUM GROOMING SERVICES
+            </p>
+
+            <h1 data-i18n="heroTitle">
+                Look Sharp.<br>Feel Confident.
+            </h1>
+
+            <p class="hero-text" data-i18n="heroText">
+                Experience the perfect haircut
+                and grooming style.
+            </p>
+
+            <p class="owner-name">
+                <span data-i18n="ownerLabel">Owned & Managed by</span>
+                <strong>Kiran</strong>
+            </p>
+
+            <a href="tel:+919591198033" class="call-btn">
+
+                <i class="fa-solid fa-phone"></i>
+
+                <span data-i18n="callKiran">Call Kiran</span>
+
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="images/hero.jpg"
+                alt="Professional barber giving a haircut">
+
+        </div>
+
+    </section>
+
+
+    <!-- SERVICES SECTION -->
+    <section class="services section" id="services">
+
+        <h2 class="section-title" data-i18n="servicesTitle">
+            Our Services
+        </h2>
+
+        <div class="service-container">
+
+            <!-- Haircut -->
+            <div class="service-card">
+
+                <img src="images/haircut.jpg" alt="Men's haircut">
+
+                <h3 data-i18n="haircut">Haircut</h3>
+
+                <p data-i18n="haircutDesc">
+                    Fresh and stylish haircut
+                </p>
+
+            </div>
+
+
+            <!-- Beard Trim -->
+            <div class="service-card">
+
+                <img src="images/beard.jpg" alt="Beard trimming">
+
+                <h3 data-i18n="beard">Beard Trim</h3>
+
+                <p data-i18n="beardDesc">
+                    Perfect beard styling
+                </p>
+
+            </div>
+
+
+            <!-- Haircut + Beard -->
+            <div class="service-card">
+
+                <img src="images/combo.jpg" alt="Haircut and beard">
+
+                <h3 data-i18n="combo">Haircut + Beard</h3>
+
+                <p data-i18n="comboDesc">
+                    Complete grooming package
+                </p>
+
+            </div>
+
+
+            <!-- Facial -->
+            <div class="service-card">
+
+                <img src="images/facial.jpg" alt="Men's facial">
+
+                <h3 data-i18n="facial">Facial</h3>
+
+                <p data-i18n="facialDesc">
+                    Refreshing facial care
+                </p>
+
+            </div>
+
+
+            <!-- Hair Coloring -->
+            <div class="service-card">
+
+                <img src="images/coloring.jpg" alt="Men's hair coloring">
+
+                <h3 data-i18n="coloring">Hair Coloring</h3>
+
+                <p data-i18n="coloringDesc">
+                    Stylish hair color and makeover
+                </p>
+
+            </div>
+
+
+            <!-- Hair Straightening -->
+            <div class="service-card">
+
+                <img src="images/straightening.jpg" alt="Hair straightening">
+
+                <h3 data-i18n="straightening">Hair Straightening</h3>
+
+                <p data-i18n="straighteningDesc">
+                    Smooth and straight hairstyle
+                </p>
+
+            </div>
+
+
+            <!-- Head Massage -->
+            <div class="service-card">
+
+                <img src="images/massage.jpg" alt="Head massage">
+
+                <h3 data-i18n="massage">Head Massage</h3>
+
+                <p data-i18n="massageDesc">
+                    Relaxing head massage
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- GALLERY SECTION -->
+    <section class="gallery section" id="gallery">
+
+        <h2 class="section-title" data-i18n="galleryTitle">
+            Haircut Gallery
+        </h2>
+
+        <div class="gallery-container">
+
+            <img src="images/gallery1.jpg" alt="Modern men's hairstyle">
+
+            <img src="images/gallery2.jpg" alt="Stylish men's haircut">
+
+            <img src="images/gallery3.jpg" alt="Men's grooming style">
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="contact section" id="contact">
+
+        <h2 class="section-title" data-i18n="contactTitle">
+            Contact Us
+        </h2>
+
+        <div class="contact-details">
+
+            <p>
+                <i class="fa-solid fa-user"></i>
+                <span>
+                    <span data-i18n="ownerContact">Owner</span>: Kiran
+                </span>
+            </p>
+
+            <p>
+                <i class="fa-solid fa-phone"></i>
+                <a href="tel:+919591198033">9591198033</a>
+            </p>
+
+            <p>
+                <i class="fa-solid fa-location-dot"></i>
+                <span data-i18n="locationText">
+                    Visit Gruthic Men's Parlour
+                </span>
+            </p>
+
+            <p>
+                <i class="fa-regular fa-clock"></i>
+                <span data-i18n="timing">
+                    Open: 7:30 AM – 9:00 PM
+                </span>
+            </p>
+
+            <p class="holiday">
+                <i class="fa-solid fa-calendar-xmark"></i>
+                <span data-i18n="holiday">
+                    Tuesday: Closed
+                </span>
+            </p>
+
+        </div>
+
+
+        <!-- CALL BUTTON -->
+        <a href="tel:+919591198033" class="call-btn contact-call">
+
+            <i class="fa-solid fa-phone"></i>
+
+            <span data-i18n="callKiran">Call Kiran</span>
+
+        </a>
+
+
+        <!-- GOOGLE MAPS -->
+        <a href="https://www.google.com/maps?q=12.316749572753906,76.77305603027344&z=17&hl=en"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="map-link">
+
+            <i class="fa-solid fa-map-location-dot"></i>
+
+            <span data-i18n="map">View on Google Maps</span>
+
+        </a>
+
+
+        <!-- INSTAGRAM -->
+        <a href="https://www.instagram.com/kiran_rcb_lover?hvrq=MWNveWt6cnpqNGwzeA%3D%3D&utm_source=qr"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="instagram-link">
+
+            <i class="fa-brands fa-instagram"></i>
+
+            <span data-i18n="instagram">Follow on Instagram</span>
+
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <h3>GRUTHIC MEN'S PARLOUR</h3>
+
+        <p data-i18n="tagline">Look Good. Feel Great.</p>
+
+        <p>
+            <span data-i18n="ownerLabel">Owned & Managed by</span>
+            Kiran
+        </p>
+
+        <p class="copyright">
+            © 2026 Gruthic Men's Parlour. All Rights Reserved.
+        </p>
+        <div class="developer-credit">
+    <div class="developer-name">
+        Developed by <strong>Shiva Prakash R S</strong>
+    </div>
+
+    <div class="developer-contact">
+        Contact: <a href="tel:7204002829">7204002829</a>
+    </div>
+</div>
+
+    </footer>
+
+
+    <!-- MOBILE BOTTOM NAVIGATION -->
+    <nav class="bottom-nav">
+
+        <a href="#home">
+            <i class="fa-solid fa-house"></i>
+            <span data-i18n="home">Home</span>
+        </a>
+
+        <a href="#services">
+            <i class="fa-solid fa-scissors"></i>
+            <span data-i18n="services">Services</span>
+        </a>
+
+        <a href="#gallery">
+            <i class="fa-regular fa-images"></i>
+            <span data-i18n="gallery">Gallery</span>
+        </a>
+
+        <a href="#contact">
+            <i class="fa-solid fa-phone"></i>
+            <span data-i18n="contact">Contact</span>
+        </a>
+
+    </nav>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,608 @@
+
+/* =================================
+   1. GLOBAL STYLES
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --beige: #F5E6D3;
+    --cream: #FFF8EF;
+    --brown: #5C3825;
+    --dark-brown: #321C10;
+    --light-brown: #8B654B;
+    --white: #FFFFFF;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'DM Sans', 'Noto Sans Kannada', sans-serif;
+    background-color: var(--cream);
+    color: var(--dark-brown);
+    overflow-x: hidden;
+    padding-bottom: 75px;
+}
+
+body.kn {
+    font-family: 'Noto Sans Kannada', sans-serif;
+}
+
+
+/* =================================
+   2. HEADER
+================================= */
+
+.header {
+    width: 100%;
+    padding: 14px 5%;
+    background-color: var(--cream);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 12px rgba(50, 28, 16, 0.08);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: var(--dark-brown);
+}
+
+.logo i {
+    font-size: 25px;
+    color: var(--brown);
+}
+
+.logo h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: var(--light-brown);
+}
+
+
+/* =================================
+   3. LANGUAGE SWITCHER
+================================= */
+
+.language-switch {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    background-color: var(--beige);
+    padding: 4px;
+    border-radius: 25px;
+}
+
+.lang-btn {
+    border: none;
+    background: transparent;
+    color: var(--brown);
+    padding: 7px 10px;
+    font-size: 11px;
+    font-weight: 700;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: 0.3s;
+}
+
+.lang-btn.active {
+    background-color: var(--brown);
+    color: var(--white);
+}
+
+
+/* =================================
+   4. MOBILE MENU
+================================= */
+
+.menu-btn {
+    background: none;
+    border: none;
+    font-size: 22px;
+    color: var(--dark-brown);
+    cursor: pointer;
+}
+
+.nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: var(--cream);
+    padding: 20px 6%;
+    flex-direction: column;
+    gap: 20px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.08);
+}
+
+.nav.active {
+    display: flex;
+}
+
+.nav a {
+    text-decoration: none;
+    color: var(--dark-brown);
+    font-weight: 600;
+    font-size: 14px;
+}
+
+
+/* =================================
+   5. HERO SECTION
+================================= */
+
+.hero {
+    background-color: var(--beige);
+    padding: 35px 6%;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.hero-content {
+    text-align: center;
+}
+
+.subtitle {
+    color: var(--light-brown);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.hero-text {
+    font-size: 14px;
+    color: var(--light-brown);
+    line-height: 1.8;
+}
+
+.owner-name {
+    margin-top: 12px;
+    font-size: 13px;
+    color: var(--light-brown);
+}
+
+.owner-name strong {
+    color: var(--dark-brown);
+}
+
+.hero-image {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* =================================
+   6. CALL BUTTON
+================================= */
+
+.call-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color: var(--brown);
+    color: var(--white);
+    padding: 14px 28px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.call-btn:hover {
+    background-color: var(--dark-brown);
+    transform: translateY(-2px);
+}
+
+
+/* =================================
+   7. COMMON SECTIONS
+================================= */
+
+.section {
+    padding: 45px 6%;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    text-align: center;
+    margin-bottom: 28px;
+    color: var(--dark-brown);
+}
+
+
+/* =================================
+   8. SERVICES SECTION
+================================= */
+
+.services {
+    background-color: var(--cream);
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.service-card {
+    background-color: var(--beige);
+    border-radius: 12px;
+    overflow: hidden;
+    padding-bottom: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(50, 28, 16, 0.07);
+}
+
+.service-card img {
+    width: 100%;
+    height: 135px;
+    object-fit: cover;
+    display: block;
+}
+
+.service-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    margin: 13px 5px 6px;
+}
+
+.service-card p {
+    font-size: 11px;
+    color: var(--light-brown);
+    padding: 0 7px;
+    line-height: 1.6;
+}
+
+
+/* =================================
+   9. GALLERY SECTION
+================================= */
+
+.gallery {
+    background-color: var(--beige);
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.gallery-container img {
+    width: 100%;
+    height: 165px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.gallery-container img:last-child {
+    grid-column: span 2;
+    height: 200px;
+}
+
+
+/* =================================
+   10. CONTACT SECTION
+================================= */
+
+.contact {
+    background-color: var(--cream);
+    text-align: center;
+}
+
+.contact-details {
+    text-align: left;
+    background-color: var(--beige);
+    padding: 20px 15px;
+    border-radius: 12px;
+}
+
+.contact-details p {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.contact-details p:last-child {
+    margin-bottom: 0;
+}
+
+.contact-details i {
+    color: var(--brown);
+    font-size: 17px;
+    width: 20px;
+    flex-shrink: 0;
+}
+
+.contact-details a {
+    color: var(--dark-brown);
+    text-decoration: none;
+}
+
+.contact-call {
+    display: flex;
+    width: 100%;
+}
+
+.map-link,
+.instagram-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    text-decoration: none;
+    color: var(--brown);
+    font-weight: 700;
+    font-size: 13px;
+    margin-top: 18px;
+}
+
+
+/* =================================
+   11. FOOTER
+================================= */
+
+.footer {
+    background-color: var(--dark-brown);
+    color: var(--white);
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.footer h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+}
+
+.footer p {
+    font-size: 12px;
+    margin-top: 10px;
+    color: var(--beige);
+}
+
+.footer .copyright {
+    font-size: 10px;
+    margin-top: 22px;
+    opacity: 0.7;
+}
+
+
+/* =================================
+   12. BOTTOM NAVIGATION
+================================= */
+
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--dark-brown);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 12px 5px;
+    z-index: 1000;
+    box-shadow: 0 -3px 12px rgba(0,0,0,0.12);
+}
+
+.bottom-nav a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    color: var(--beige);
+    text-decoration: none;
+    font-size: 10px;
+}
+
+.bottom-nav a i {
+    font-size: 18px;
+}
+
+.bottom-nav a:hover {
+    color: var(--white);
+}
+
+
+/* =================================
+   13. TABLET AND DESKTOP
+================================= */
+
+@media (min-width: 768px) {
+
+    body {
+        padding-bottom: 0;
+    }
+
+    .header {
+        padding: 18px 8%;
+    }
+
+    .menu-btn {
+        display: none;
+    }
+
+    .nav {
+        display: flex;
+        position: static;
+        width: auto;
+        padding: 0;
+        flex-direction: row;
+        box-shadow: none;
+        gap: 25px;
+    }
+
+    .hero {
+        flex-direction: row;
+        align-items: center;
+        padding: 60px 8%;
+        gap: 40px;
+    }
+
+    .hero-content {
+        flex: 1;
+        text-align: left;
+    }
+
+    .hero h1 {
+        font-size: 50px;
+    }
+
+    .hero-image {
+        flex: 1;
+        height: 400px;
+    }
+
+    .service-container {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .service-card img {
+        height: 210px;
+    }
+
+    .service-card h3 {
+        font-size: 20px;
+    }
+
+    .service-card p {
+        font-size: 13px;
+    }
+
+    .gallery-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .gallery-container img,
+    .gallery-container img:last-child {
+        grid-column: auto;
+        height: 260px;
+    }
+
+    .bottom-nav {
+        display: none;
+    }
+
+    .section {
+        padding: 65px 8%;
+    }
+
+    .contact-details {
+        max-width: 550px;
+        margin: auto;
+    }
+
+    .contact-call {
+        max-width: 250px;
+        margin: 25px auto 0;
+    }
+}
+
+
+/* =================================
+   14. SMALL PHONE ADJUSTMENTS
+================================= */
+
+@media (max-width: 360px) {
+
+    .logo h2 {
+        font-size: 15px;
+    }
+
+    .logo span {
+        font-size: 8px;
+    }
+
+    .lang-btn {
+        padding: 6px 8px;
+        font-size: 10px;
+    }
+
+    .service-container {
+        gap: 10px;
+    }
+
+    .service-card h3 {
+        font-size: 14px;
+    }
+}
+
+/* Developer Credit */
+.developer-credit {
+    text-align: center;
+    font-size: 11px;
+    color: #c9ad96;
+    margin-top: 12px;
+    padding: 10px 5px;
+    opacity: 0.9;
+}
+
+.developer-name {
+    white-space: nowrap;
+    font-size: 11px;
+}
+
+.developer-name strong {
+    color: #f5e6d3;
+    font-weight: 600;
+}
+
+.developer-contact {
+    margin-top: 5px;
+    font-size: 11px;
+}
+
+.developer-contact a {
+    color: #f5e6d3;
+    text-decoration: none;
+}
+
+.developer-contact a:hover {
+    text-decoration: underline;
+}
